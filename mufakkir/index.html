@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مفكر Mufakkir — Puzzle Game UI · Noura Almodaifer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lalezar&family=Baloo+Bhaijaan+2:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{--navy:#1E1240;--grape:#5B2EE5;--sun:#FFD23F;--pink:#FF4F9A;--cyan:#29C5F6;--mint:#2EE6A6;--orange:#FF8A3D;--paper:#FFFFFF;--soft:#5E5480}
+  *{box-sizing:border-box}
+  body{margin:0;background:#F3EEFF;color:var(--navy);font-family:"Baloo Bhaijaan 2",system-ui,sans-serif;line-height:1.6}
+  .hero{background:linear-gradient(135deg,#5B2EE5 0%,#9B4DFF 55%,#FF6FB0 100%);color:#fff;padding:40px 24px 120px}
+  .inner{max-width:1180px;margin:0 auto}
+  a.back{color:#fff;font-weight:800;text-decoration:none;opacity:.9}
+  .tag{display:inline-block;background:var(--sun);color:var(--navy);border:3px solid var(--navy);border-radius:14px;padding:2px 14px;font-size:13px;font-weight:800;letter-spacing:.08em;margin-top:24px;box-shadow:0 4px 0 var(--navy);transform:rotate(-2deg)}
+  h1{font-family:Lalezar,sans-serif;font-weight:400;font-size:clamp(56px,10vw,104px);line-height:1;margin:18px 0 4px;text-shadow:0 6px 0 var(--navy)}
+  h1 small{font-family:"Baloo Bhaijaan 2",sans-serif;font-weight:800;font-size:.32em;text-shadow:none;opacity:.95}
+  .lead{font-size:19px;max-width:680px;margin:10px 0 0}
+  .meta{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0 0}
+  .pill{background:rgba(255,255,255,.18);border:2px solid rgba(255,255,255,.5);border-radius:999px;padding:3px 14px;font-weight:700;font-size:14px}
+  .wrap{max-width:1180px;margin:-90px auto 0;padding:0 24px 80px}
+  h2{font-family:Lalezar,sans-serif;font-weight:400;font-size:34px;margin:56px 0 10px}
+  .shot{background:var(--paper);border:3px solid var(--navy);border-radius:24px;padding:12px;box-shadow:0 8px 0 var(--navy)}
+  .shot img{width:100%;display:block;border-radius:14px}
+  p{max-width:760px;font-size:17px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin-top:16px}
+  .box{background:var(--paper);border:3px solid var(--navy);border-radius:18px;padding:16px 20px;box-shadow:0 5px 0 var(--navy)}
+  .box b{display:block;font-size:18px}
+  .box .ar{font-family:Lalezar,sans-serif;font-size:22px;color:var(--grape)}
+  .box span{color:var(--soft);font-size:15px}
+  .swatches{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px;margin-top:16px}
+  .sw{background:var(--paper);border:3px solid var(--navy);border-radius:16px;overflow:hidden}
+  .sw div{height:56px;border-bottom:3px solid var(--navy)}
+  .sw span{display:block;padding:6px 12px;font-size:14px;font-weight:800}
+  footer{margin-top:56px;color:var(--soft);font-size:14px;text-align:center}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="inner">
+    <a class="back" href="../">← All projects</a><br>
+    <span class="tag">GAME UI · CONCEPT</span>
+    <h1><span dir="rtl" lang="ar">مفكر</span> <small>Mufakkir</small></h1>
+    <p class="lead">A bold, bright puzzle game in Arabic, with a little brain buddy who cheers you on while you match colorful shapes.</p>
+    <div class="meta"><span class="pill">Designer: Noura Almodaifer</span><span class="pill">Figma</span><span class="pill">Desktop / console · 1920 × 1080</span><span class="pill">Arabic · right to left</span></div>
+  </div>
+</header>
+<div class="wrap">
+  <div class="shot"><img src="images/title.png" alt="Mufakkir title screen with the brain mascot and play buttons"></div>
+
+  <h2>The idea</h2>
+  <p>Most puzzle games are designed in English first and translated later. مفكر ("thinker") is designed in Arabic from the start: the whole layout reads right to left, numbers use Arabic digits, and the playful tone comes from the words as much as from the colors. The mascot is a cheerful brain in a graduation cap who reacts to how you're doing.</p>
+  <div class="grid">
+    <div class="box"><span class="ar" dir="rtl" lang="ar">الشاشة الرئيسية</span><b>Title screen</b><span>Big logo, tagline, a Play button, "Continue · Level 27" and settings, with sound, music and trophy buttons.</span></div>
+    <div class="box"><span class="ar" dir="rtl" lang="ar">خريطة العالم</span><b>World map</b><span>Three island worlds, finished, current and locked, with a level path, star ratings and a level card at the bottom.</span></div>
+    <div class="box"><span class="ar" dir="rtl" lang="ar">اللعب</span><b>Gameplay</b><span>A 7 × 6 shape board with a combo, score and stars, moves left, level goals and helpers (undo and hint).</span></div>
+  </div>
+
+  <h2>World map</h2>
+  <div class="shot"><img src="images/world-map.png" alt="Mufakkir world map with three island worlds and a level path"></div>
+
+  <h2>Gameplay</h2>
+  <div class="shot"><img src="images/gameplay.png" alt="Mufakkir gameplay screen with the shape board, score, moves and goals"></div>
+
+  <h2>Visual style</h2>
+  <p>Deep grape and navy as the base, with five bright tile colors, one for each shape, so each shape is easy to spot by color <i>and</i> by symbol. Thick navy outlines and chunky bottom shadows make everything feel like a toy you can press. Headings use <i>Lalezar</i> and body text uses <i>Baloo Bhaijaan 2</i>, both made for Arabic.</p>
+  <div class="swatches">
+    <div class="sw"><div style="background:#1E1240"></div><span>Navy #1E1240</span></div>
+    <div class="sw"><div style="background:#5B2EE5"></div><span>Grape #5B2EE5</span></div>
+    <div class="sw"><div style="background:#FFD23F"></div><span>Sun #FFD23F</span></div>
+    <div class="sw"><div style="background:#FF4F9A"></div><span>Pink #FF4F9A</span></div>
+    <div class="sw"><div style="background:#29C5F6"></div><span>Cyan #29C5F6</span></div>
+    <div class="sw"><div style="background:#2EE6A6"></div><span>Mint #2EE6A6</span></div>
+    <div class="sw"><div style="background:#FF8A3D"></div><span>Orange #FF8A3D</span></div>
+  </div>
+
+  <h2>Design system</h2>
+  <p>Colors are Figma variables. Reusable components: a <b>Game button</b> with an editable label, a <b>Puzzle tile</b> with five shape variants, a <b>Level node</b> with Done, Current and Locked states, an <b>Icon button</b> with a swappable icon, a set of icons, and the <b>brain mascot</b>.</p>
+  <div class="shot"><img src="images/components.png" alt="Mufakkir components: game button, puzzle tiles, level nodes, icon button, icons and brain mascot"></div>
+
+  <footer>The brain mascot, icons and tiles are hand-drawn vectors in Figma. مفكر is a design concept, not a built game; all levels and scores are sample data.</footer>
+</div>
+</body>
+</html>
