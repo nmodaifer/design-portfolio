@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Noura Almodaifer · Design Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Shantell+Sans:wght@500;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{--cream:#FFF4E8;--paper:#FFFBF5;--ink:#4A3B30;--ink-soft:#8A7768;--butter:#F7DA8E;--sage:#A9C49F}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--cream);color:var(--ink);font-family:Nunito,system-ui,sans-serif;line-height:1.6}
+  h1,h2,.sticker{font-family:"Shantell Sans",cursive}
+  .wrap{max-width:1000px;margin:0 auto;padding:56px 24px 80px}
+  .sticker{display:inline-block;background:var(--butter);border:2px solid var(--ink);border-radius:12px;padding:2px 12px;font-size:13px;font-weight:700;letter-spacing:.06em;transform:rotate(-3deg)}
+  h1{font-size:clamp(36px,6vw,56px);margin:12px 0 6px}
+  .lead{font-size:18px;color:var(--ink-soft);max-width:640px;margin:0 0 40px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:28px}
+  a.card{display:block;text-decoration:none;color:inherit;background:var(--paper);border:2px solid var(--ink);border-radius:24px;box-shadow:0 5px 0 var(--ink);overflow:hidden;transition:transform .15s}
+  a.card:hover{transform:translateY(-3px)}
+  a.card img{width:100%;display:block;border-bottom:2px solid var(--ink)}
+  .card .body{padding:18px 20px 22px}
+  .card h2{margin:0 0 4px;font-size:24px}
+  .card p{margin:0;color:var(--ink-soft)}
+  .soon{display:flex;align-items:center;justify-content:center;min-height:240px;border:2px dashed var(--ink-soft);border-radius:24px;color:var(--ink-soft);font-family:"Shantell Sans",cursive;font-size:20px}
+  footer{margin-top:56px;color:var(--ink-soft);font-size:14px;text-align:center}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <span class="sticker">UI/UX PORTFOLIO</span>
+  <h1>Hi, I'm Noura 👋</h1>
+  <p class="lead">Information Systems student at Imam Mohammad Ibn Saud Islamic University. I design soft, friendly interfaces and I'm interested in UI/UX and technical project management.</p>
+  <div class="grid">
+    <a class="card" href="leafy/">
+      <img src="leafy/images/overview.png" alt="Leafy plant care app screens">
+      <div class="body"><h2>Leafy 🌿</h2><p>A cozy, hand-drawn plant care app. Mobile UI concept in Figma.</p></div>
+    </a>
+    <div class="soon">More designs coming soon ✿</div>
+  </div>
+  <footer>© 2026 Noura Almodaifer</footer>
+</div>
+</body>
+</html>
