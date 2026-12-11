@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cura Pharmacy — Dashboard · Noura Almodaifer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#F7F5FB;--surface:#FFFFFF;--line:#ECE8F3;--ink:#2E2A3B;--soft:#7A748C;--lilac:#C8B6F2;--lilac-light:#EFE9FC;--lilac-deep:#6D4FC2;--butter:#FBE39A;--butter-light:#FFF7DC}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:"Plus Jakarta Sans",system-ui,sans-serif;line-height:1.6}
+  .wrap{max-width:1180px;margin:0 auto;padding:40px 24px 80px}
+  a.back{color:var(--lilac-deep);font-weight:700;text-decoration:none}
+  .tag{display:inline-block;background:var(--butter);color:#9A7410;border-radius:999px;padding:3px 12px;font-size:12px;font-weight:800;letter-spacing:.08em;margin-top:24px}
+  h1{font-size:clamp(36px,6vw,56px);letter-spacing:-.03em;margin:10px 0 6px;line-height:1.1}
+  h2{font-size:26px;letter-spacing:-.02em;margin:56px 0 12px}
+  .lead{font-size:18px;color:var(--soft);max-width:680px;margin:0}
+  .meta{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0 32px}
+  .pill{background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-weight:600;font-size:14px}
+  .shot{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:14px;box-shadow:0 10px 30px rgba(109,79,194,.08)}
+  .shot img{width:100%;display:block;border-radius:12px}
+  p{max-width:760px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin-top:16px}
+  .box{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:18px 20px}
+  .box b{display:block;margin-bottom:4px}
+  .box span{color:var(--soft);font-size:15px}
+  .swatches{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px;margin-top:16px}
+  .sw{background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+  .sw div{height:56px}
+  .sw span{display:block;padding:8px 12px;font-size:13px;font-weight:700}
+  footer{margin-top:56px;color:var(--soft);font-size:14px;text-align:center}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="../">← All projects</a><br>
+  <span class="tag">WEB DASHBOARD · CONCEPT</span>
+  <h1>Cura Pharmacy 💊</h1>
+  <p class="lead">A clean, pastel dashboard that helps a pharmacy branch manager see the day at a glance and keep medicine stock under control.</p>
+  <div class="meta"><span class="pill">Designer: Noura Almodaifer</span><span class="pill">Figma</span><span class="pill">Desktop · 1440 × 1024</span></div>
+
+  <div class="shot"><img src="images/overview.png" alt="Cura overview dashboard"></div>
+
+  <h2>The idea</h2>
+  <p>Pharmacy systems are often busy and hard to read. Cura keeps the important things up front, such as what sold today, what is running out and what is about to expire, so the manager can act quickly. It's inspired by my ERP Systems course project on implementing Odoo (Sales, Purchase and Inventory) for a pharmacy.</p>
+  <div class="grid">
+    <div class="box"><b>Overview</b><span>Summary cards, weekly sales chart, top sellers, low stock with one-click reorder, and expiring medicines.</span></div>
+    <div class="box"><b>Inventory</b><span>Filter tabs with counts, search and filters, and a full table with batch, expiry, stock level, price and status.</span></div>
+  </div>
+
+  <h2>Inventory</h2>
+  <div class="shot"><img src="images/inventory.png" alt="Cura inventory screen"></div>
+
+  <h2>Visual style</h2>
+  <p>Soft lilac and butter yellow on a very light lilac background, with mint, rose and lilac for statuses. <i>Plus Jakarta Sans</i> throughout, 20px rounded cards, pill-shaped status labels and very soft shadows.</p>
+  <div class="swatches">
+    <div class="sw"><div style="background:#F7F5FB"></div><span>Background #F7F5FB</span></div>
+    <div class="sw"><div style="background:#C8B6F2"></div><span>Lilac #C8B6F2</span></div>
+    <div class="sw"><div style="background:#6D4FC2"></div><span>Lilac deep #6D4FC2</span></div>
+    <div class="sw"><div style="background:#FBE39A"></div><span>Butter #FBE39A</span></div>
+    <div class="sw"><div style="background:#2E8A5F"></div><span>Mint #2E8A5F</span></div>
+    <div class="sw"><div style="background:#C2475A"></div><span>Rose #C2475A</span></div>
+    <div class="sw"><div style="background:#2E2A3B"></div><span>Ink #2E2A3B</span></div>
+  </div>
+
+  <h2>Design system</h2>
+  <p>Colors and corner radii are Figma variables. Reusable components: a <b>KPI card</b> (editable text, swappable icon), a <b>Status pill</b> with four variants, and an <b>Inventory row</b> with a nested status pill.</p>
+  <div class="shot"><img src="images/components.png" alt="Cura components: KPI card, icons, status pills and inventory row"></div>
+
+  <footer>Cura Pharmacy is a made-up brand; all medicines, numbers and suppliers are sample data. Design concept, not a built app.</footer>
+</div>
+</body>
+</html>

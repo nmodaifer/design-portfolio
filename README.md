@@ -9,7 +9,12 @@ Information Systems student at Imam Mohammad Ibn Saud Islamic University, intere
 | Project | Description |
 | --- | --- |
 | [🌿 Leafy — Plant Care App](leafy/) | A cozy, hand-drawn mobile app for keeping houseplants happy: daily care tasks, a plant collection and a growth diary. Peach and sage palette, designed in Figma. |
+| [💊 Cura Pharmacy — Dashboard](cura/) | A clean, pastel web dashboard for a pharmacy branch: sales overview, low stock, expiring medicines and a full inventory table. Lilac and butter palette, designed in Figma. |
 
+### Leafy
 [![Leafy screens](leafy/images/overview.png)](leafy/)
+
+### Cura Pharmacy
+[![Cura dashboard](cura/images/overview.png)](cura/)
 
 *More designs coming soon.*
